@@ -1,4 +1,12 @@
-FROM ubuntu:18.04
+FROM ubuntu:24.04
+
+RUN apt-get update && apt-get install -y \
+    curl \
+    git \
+    ca-certificates \
+    build-essential \
+    zsh \
+    && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /home/
 
